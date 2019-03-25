@@ -8,7 +8,7 @@ We'll examine how the state can be used both **programmatically** and **via the 
  
 ## Programmatic usage
 
-The [**linnaeus** taxonomy acquisition project](https://github.com/clulab/research/tree/master/linnaeus) is leverages Odinson to identify hypernymy relations using Hearst patterns.  
+The [**linnaeus** taxonomy acquisition project](https://github.com/clulab/research/tree/master/linnaeus) relies on Odinson to identify hypernymy relations using Hearst patterns.  
 
 This project, written in Scala, first identifies [noun phrases (NPs)](https://github.com/clulab/research/blob/master/linnaeus/src/main/scala/org/clulab/linnaeus/apps/ExtractNPs.scala) before mining for [hypernymy relations that involve such NPs](https://github.com/clulab/research/blob/master/linnaeus/src/main/scala/org/clulab/linnaeus/apps/ExtractHypernyms.scala).
 
