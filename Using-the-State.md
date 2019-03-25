@@ -56,4 +56,11 @@ Enter the following pattern in the **Odinson Query** box:
 ```
 (?<patient> @Disease) <nsubjpass [lemma=cause] >nmod_by >nmod_such_as? >conj? (?<agent> [])
 ```
+This pattern involves two **named captures** denoted by the `(?<argname> )` syntax.
+
+To execute this query, run the following command in the terminal:
+```
+:query
+```
+
 [[/images/odinson-query-3-disease.png|disease-query-3-of-3]]
