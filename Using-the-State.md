@@ -32,7 +32,7 @@ Run the following command in the terminal:
 
 ### Step 2: Committing results
 
-Imagine we're satisfied with the results returned by this query.  We can now commit such spans with a label of our choosing (ex. __Disease__).
+Imagine we're satisfied with the results returned by our last query.  We can now commit those spans with a label of our choosing (ex. __Disease__).
 
 We'll use the same pattern in the **Odinson Query** box:
 ```
