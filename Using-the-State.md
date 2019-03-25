@@ -48,9 +48,9 @@ To save the results (i.e., matching spans) to the state using the label **Diseas
 [[/images/odinson-query-2-disease.png|disease-query-2-of-3]]
 
 ### Step 3: Referencing committed results
-Now that we've saved labeled results (i.e., <i>mentions</i>) to the state, we can now reference these mentions in in subsequent patterns using the `@Label` syntax.
+Now that we've saved labeled results (i.e., <i>mentions</i>) to the state, we can now reference these mentions in subsequent patterns using the `@Label` syntax.
 
-We've already found mentions of certain diseases.  Now let's mine the corpus for relations that capture possible causes of these diseases.  
+In the previous step, we stored mentions of certain diseases in our state using the **Disease** label.  Now let's mine the corpus for relations that capture possible causes of these diseases.  
 
 Enter the following pattern in the **Odinson Query** box:
 ```
