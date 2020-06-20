@@ -3,21 +3,26 @@
 1. Serialization
 2. Event rules
 3. Traversals
-4. Util (Unicode for now?)
+4. Util
 5. Patterns
-7. Basic tests (test very basic functionality)
+7. Basic tests
 
-Groups that should be added?
+Groups that will be added in the future:
 
 6. Quantifiers
 8. Logical Operators
 9. Basic Functioning
 
-What to do with TestPatterns.scala?
 
 #### Fixtures
 
 List of fixtures for core tests.
 
-Righ now classes are extending FlatSpec with Matchers,
-but in the future I want to have a base class with the mixtures we need.
+All tests extend BaseSpec, that extends FlatSpec with Matchers.
+Event tests extend EventSpec.
+EventSpec also extends BaseSpec.
+
+_TODO: put an Image _
+
+
+
