@@ -22,7 +22,7 @@ All tests extend BaseSpec, that extends FlatSpec with Matchers.
 Event tests extend EventSpec.
 EventSpec also extends BaseSpec.
 
-_TODO: put an Image _
+_TODO: put an Image_
 
 
 
