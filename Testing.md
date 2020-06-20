@@ -1,3 +1,13 @@
+# Testing
+
+## How to run tests?
+
+_TODO_
+
+## How to run code coverage?
+
+_TODO_
+
 ### Types of tests
 
 1. Serialization
